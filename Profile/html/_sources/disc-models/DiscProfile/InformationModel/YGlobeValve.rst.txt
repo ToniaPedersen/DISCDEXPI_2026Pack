@@ -1,0 +1,5 @@
+YGlobeValve
+===========
+
+.. sp:internal-autoelement::
+   :element: DiscProfile.InformationModel.YGlobeValve

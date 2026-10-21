@@ -1,0 +1,5 @@
+ND0306B
+=======
+
+.. sp:internal-autoelement::
+   :element: DiscProfile.SymbolCatalogue.ND0306B

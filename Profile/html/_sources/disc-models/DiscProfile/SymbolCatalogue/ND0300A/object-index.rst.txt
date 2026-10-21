@@ -1,0 +1,5 @@
+ND0300A
+=======
+
+.. sp:internal-autoelement::
+   :element: DiscProfile.SymbolCatalogue.ND0300A

@@ -1,0 +1,5 @@
+GateValveWithPlug
+=================
+
+.. sp:internal-autoelement::
+   :element: DiscProfile.InformationModel.GateValveWithPlug

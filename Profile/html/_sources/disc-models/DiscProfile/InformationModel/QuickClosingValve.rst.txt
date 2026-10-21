@@ -1,0 +1,5 @@
+QuickClosingValve
+=================
+
+.. sp:internal-autoelement::
+   :element: DiscProfile.InformationModel.QuickClosingValve

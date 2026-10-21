@@ -1,0 +1,5 @@
+Low
+===
+
+.. sp:internal-autoelement::
+   :element: DiscProfile.InformationModel.ProcessInstrumentationFunctionTypeCodes.Low

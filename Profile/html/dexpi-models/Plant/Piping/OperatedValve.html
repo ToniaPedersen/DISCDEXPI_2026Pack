@@ -4,11 +4,11 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <title>OperatedValve — DISC Profile 0.6.4</title>
+    <title>OperatedValve — DISC Profile 0.6.6</title>
     <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=b86133f3">
     <link rel="stylesheet" type="text/css" href="../../../_static/basic_mod.css?v=9b2032db">
     <link rel="stylesheet" type="text/css" href="../../../_static/sp.css">
-    <script src="../../../_static/documentation_options.js?v=73d9a94e"></script>
+    <script src="../../../_static/documentation_options.js?v=e059a73d"></script>
     <script src="../../../_static/doctools.js?v=9bcbadda"></script>
     <script src="../../../_static/sphinx_highlight.js?v=dc90522c"></script>
     <script src="../../../_static/js/theme.js"></script>
@@ -30,7 +30,7 @@
         <p id="toggle_sidebar">
             <a href="#" title="Toggle sidebar">|||</a>
         </p>
-        <h1><a href="../../../index.html" title="Go to homepage">DISC Profile 0.6.4</a></h1>
+        <h1><a href="../../../index.html" title="Go to homepage">DISC Profile 0.6.6</a></h1>
 
         <a id="mode_toggle" href="#" @click.prevent="handleClick" :title="mode">
     <template v-if="mode == 'light'">
@@ -247,6 +247,7 @@
 <p class="rubric">Subtypes</p>
 <ul class="simple">
 <li><p><a class="sp-element reference internal" href="AngleBallValve.html"><span class="doc">AngleBallValve</span></a></p></li>
+<li><p><a class="sp-element reference internal" href="../../../disc-models/DiscProfile/InformationModel/AngleChokeValve.html"><span class="doc">AngleChokeValve</span></a></p></li>
 <li><p><a class="sp-element reference internal" href="AngleGlobeValve.html"><span class="doc">AngleGlobeValve</span></a></p></li>
 <li><p><a class="sp-element reference internal" href="AnglePlugValve.html"><span class="doc">AnglePlugValve</span></a></p></li>
 <li><p><a class="sp-element reference internal" href="AngleValve.html"><span class="doc">AngleValve</span></a></p></li>
@@ -259,23 +260,33 @@
 <li><p><a class="sp-element reference internal" href="../../../disc-models/DiscProfile/InformationModel/DiverterValve.html"><span class="doc">DiverterValve</span></a></p></li>
 <li><p><a class="sp-element reference internal" href="../../../disc-models/DiscProfile/InformationModel/DoubleBlockAndBleedAndCheckValve.html"><span class="doc">DoubleBlockAndBleedAndCheckValve</span></a></p></li>
 <li><p><a class="sp-element reference internal" href="../../../disc-models/DiscProfile/InformationModel/DoubleBlockAndBleedValve.html"><span class="doc">DoubleBlockAndBleedValve</span></a></p></li>
+<li><p><a class="sp-element reference internal" href="../../../disc-models/DiscProfile/InformationModel/DoubleIsolationAndBleedValveTubing.html"><span class="doc">DoubleIsolationAndBleedValveTubing</span></a></p></li>
 <li><p><a class="sp-element reference internal" href="../../../disc-models/DiscProfile/InformationModel/DoubleIsolationBallValve1.html"><span class="doc">DoubleIsolationBallValve1</span></a></p></li>
 <li><p><a class="sp-element reference internal" href="../../../disc-models/DiscProfile/InformationModel/DoubleIsolationBallValve2.html"><span class="doc">DoubleIsolationBallValve2</span></a></p></li>
 <li><p><a class="sp-element reference internal" href="../../../disc-models/DiscProfile/InformationModel/FloatValve.html"><span class="doc">FloatValve</span></a></p></li>
 <li><p><a class="sp-element reference internal" href="../../../disc-models/DiscProfile/InformationModel/FlowControlAndCheckValve.html"><span class="doc">FlowControlAndCheckValve</span></a></p></li>
 <li><p><a class="sp-element reference internal" href="../../../disc-models/DiscProfile/InformationModel/FourWayValve.html"><span class="doc">FourWayValve</span></a></p></li>
 <li><p><a class="sp-element reference internal" href="GateValve.html"><span class="doc">GateValve</span></a></p></li>
+<li><p><a class="sp-element reference internal" href="../../../disc-models/DiscProfile/InformationModel/GateValveDoubleExpanding.html"><span class="doc">GateValveDoubleExpanding</span></a></p></li>
+<li><p><a class="sp-element reference internal" href="../../../disc-models/DiscProfile/InformationModel/GateValveWithPlug.html"><span class="doc">GateValveWithPlug</span></a></p></li>
 <li><p><a class="sp-element reference internal" href="GlobeValve.html"><span class="doc">GlobeValve</span></a></p></li>
+<li><p><a class="sp-element reference internal" href="../../../disc-models/DiscProfile/InformationModel/KnifeGateValve.html"><span class="doc">KnifeGateValve</span></a></p></li>
 <li><p><a class="sp-element reference internal" href="../../../disc-models/DiscProfile/InformationModel/MinimumFlowAndCheckValve.html"><span class="doc">MinimumFlowAndCheckValve</span></a></p></li>
 <li><p><a class="sp-element reference internal" href="../../../disc-models/DiscProfile/InformationModel/MonoflangeValve.html"><span class="doc">MonoflangeValve</span></a></p></li>
 <li><p><a class="sp-element reference internal" href="NeedleValve.html"><span class="doc">NeedleValve</span></a></p></li>
+<li><p><a class="sp-element reference internal" href="../../../disc-models/DiscProfile/InformationModel/NeedleValveWithPlug.html"><span class="doc">NeedleValveWithPlug</span></a></p></li>
 <li><p><a class="sp-element reference internal" href="../../../disc-models/DiscProfile/InformationModel/PinchValve.html"><span class="doc">PinchValve</span></a></p></li>
 <li><p><a class="sp-element reference internal" href="PlugValve.html"><span class="doc">PlugValve</span></a></p></li>
+<li><p><a class="sp-element reference internal" href="../../../disc-models/DiscProfile/InformationModel/QuickClosingValve.html"><span class="doc">QuickClosingValve</span></a></p></li>
 <li><p><a class="sp-element reference internal" href="../../../disc-models/DiscProfile/InformationModel/RotaryValve.html"><span class="doc">RotaryValve</span></a></p></li>
+<li><p><a class="sp-element reference internal" href="../../../disc-models/DiscProfile/InformationModel/SelfClosingValve.html"><span class="doc">SelfClosingValve</span></a></p></li>
+<li><p><a class="sp-element reference internal" href="../../../disc-models/DiscProfile/InformationModel/SlabGateValve.html"><span class="doc">SlabGateValve</span></a></p></li>
 <li><p><a class="sp-element reference internal" href="../../../disc-models/DiscProfile/InformationModel/SlideGateValve.html"><span class="doc">SlideGateValve</span></a></p></li>
+<li><p><a class="sp-element reference internal" href="../../../disc-models/DiscProfile/InformationModel/StraightThroughChokeValve.html"><span class="doc">StraightThroughChokeValve</span></a></p></li>
 <li><p><a class="sp-element reference internal" href="StraightwayValve.html"><span class="doc">StraightwayValve</span></a></p></li>
 <li><p><a class="sp-element reference internal" href="../../../disc-models/DiscProfile/InformationModel/ThreeWayValve.html"><span class="doc">ThreeWayValve</span></a></p></li>
 <li><p><a class="sp-element reference internal" href="../../../disc-models/DiscProfile/InformationModel/WedgeGateValve.html"><span class="doc">WedgeGateValve</span></a></p></li>
+<li><p><a class="sp-element reference internal" href="../../../disc-models/DiscProfile/InformationModel/YGlobeValve.html"><span class="doc">YGlobeValve</span></a></p></li>
 </ul>
 </section>
 <section id="Members">

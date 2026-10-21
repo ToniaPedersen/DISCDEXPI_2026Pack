@@ -1,0 +1,5 @@
+InergenNozzle
+=============
+
+.. sp:internal-autoelement::
+   :element: DiscProfile.InformationModel.InergenNozzle

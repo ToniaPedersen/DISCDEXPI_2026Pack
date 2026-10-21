@@ -1,0 +1,5 @@
+HeaterExtension
+===============
+
+.. sp:internal-autoelement::
+   :element: DiscProfile.InformationModel.HeaterExtension

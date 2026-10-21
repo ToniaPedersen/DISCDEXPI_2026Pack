@@ -5,11 +5,11 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>VesselExtension &#8212; DISC Profile 0.6.4</title>
+    <title>VesselExtension &#8212; DISC Profile 0.6.6</title>
     <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=b86133f3" />
     <link rel="stylesheet" type="text/css" href="../../../_static/basic_mod.css?v=9b2032db" />
     <link rel="stylesheet" type="text/css" href="../../../_static/sp.css" />
-    <script src="../../../_static/documentation_options.js?v=73d9a94e"></script>
+    <script src="../../../_static/documentation_options.js?v=e059a73d"></script>
     <script src="../../../_static/doctools.js?v=9bcbadda"></script>
     <script src="../../../_static/sphinx_highlight.js?v=dc90522c"></script>
     <script src="../../../_static/js/theme.js"></script>
@@ -31,7 +31,7 @@
         <p id="toggle_sidebar">
             <a href="#" title="Toggle sidebar">|||</a>
         </p>
-        <h1><a href="../../../index.html" title="Go to homepage">DISC Profile 0.6.4</a></h1>
+        <h1><a href="../../../index.html" title="Go to homepage">DISC Profile 0.6.6</a></h1>
 
         <a id="mode_toggle" href="#" @click.prevent="handleClick" :title="mode">
     <template v-if="mode == 'light'">
@@ -171,6 +171,80 @@
 </tr>
 </tbody>
 </table>
+<section id="member-list-section-Data Properties">
+<h3>Data Properties<a class="headerlink" href="#member-list-section-Data Properties" title="Link to this heading">¶</a></h3>
+</section>
+<table class="docutils align-left">
+<thead>
+<tr class="row-odd"><th class="head"><p>Name</p></th>
+<th class="head"><p>Multiplicity</p></th>
+<th class="head"><p>Type</p></th>
+<th class="head"><p>Ordered</p></th>
+<th class="head"><p>Unique</p></th>
+<th class="head"><p></p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><a class="sp-element reference internal" href="#sp:discprofile.informationmodel.vesselextension.insulationmaterial"><span class="std std-ref">InsulationMaterial</span></a></p></td>
+<td><p>0..1</p></td>
+<td><p><a class="sp-element reference internal" href="../../../dexpi-models/Builtin/Undefined.html"><span class="doc">Undefined</span></a><span> | </span><a class="sp-element reference internal" href="../../../dexpi-models/Builtin/String.html"><span class="doc">String</span></a></p></td>
+<td><p>no</p></td>
+<td><p>no</p></td>
+<td><p>An isolation material intended to insulate an item from its environment</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="sp-element reference internal" href="#sp:discprofile.informationmodel.vesselextension.insulationthickness"><span class="std std-ref">InsulationThickness</span></a></p></td>
+<td><p>0..1</p></td>
+<td><p><a class="sp-element reference internal" href="../../../dexpi-models/Builtin/Undefined.html"><span class="doc">Undefined</span></a><span> | </span><span>&lt;</span><a class="sp-element reference internal" href="../../../dexpi-models/Core/PhysicalQuantities/PhysicalQuantity.html"><span class="doc">PhysicalQuantity</span></a><span> with </span><a class="sp-element reference internal" href="../../../dexpi-models/Core/PhysicalQuantities/PhysicalQuantity.html#sp:core.physicalquantities.physicalquantity.unittype"><span class="std std-ref">UnitType</span></a><span> → </span><a class="sp-element reference internal" href="../../../dexpi-models/Core/PhysicalQuantities/LengthUnit.html"><span class="doc">LengthUnit</span></a><span>&gt;</span></p></td>
+<td><p>no</p></td>
+<td><p>no</p></td>
+<td><p>Insulation thickness.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="sp-element reference internal" href="#sp:discprofile.informationmodel.vesselextension.insulationtype"><span class="std std-ref">InsulationType</span></a></p></td>
+<td><p>0..1</p></td>
+<td><p><a class="sp-element reference internal" href="../../../dexpi-models/Builtin/Undefined.html"><span class="doc">Undefined</span></a><span> | </span><a class="sp-element reference internal" href="../../../dexpi-models/Builtin/String.html"><span class="doc">String</span></a></p></td>
+<td><p>no</p></td>
+<td><p>no</p></td>
+<td><p>The identification code for the insulation type.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="sp-element reference internal" href="#sp:discprofile.informationmodel.vesselextension.totalstoragecapacity"><span class="std std-ref">TotalStorageCapacity</span></a></p></td>
+<td><p>0..1</p></td>
+<td><p><a class="sp-element reference internal" href="../../../dexpi-models/Builtin/Undefined.html"><span class="doc">Undefined</span></a><span> | </span><span>&lt;</span><a class="sp-element reference internal" href="../../../dexpi-models/Core/PhysicalQuantities/PhysicalQuantity.html"><span class="doc">PhysicalQuantity</span></a><span> with </span><a class="sp-element reference internal" href="../../../dexpi-models/Core/PhysicalQuantities/PhysicalQuantity.html#sp:core.physicalquantities.physicalquantity.unittype"><span class="std std-ref">UnitType</span></a><span> → </span><a class="sp-element reference internal" href="../../../dexpi-models/Core/PhysicalQuantities/VolumeUnit.html"><span class="doc">VolumeUnit</span></a><span>&gt;</span></p></td>
+<td><p>no</p></td>
+<td><p>no</p></td>
+<td><p>Net storage capacity</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="sp:discprofile.informationmodel.vesselextension.insulationmaterial">
+<h2>InsulationMaterial<a class="headerlink" href="#sp:discprofile.informationmodel.vesselextension.insulationmaterial" title="Link to this heading">¶</a></h2>
+<p class="rubric">Data Property</p>
+<p>An isolation material intended to insulate an item from its environment</p>
+<p><strong>Type:</strong><span> </span><a class="sp-element reference internal" href="../../../dexpi-models/Builtin/Undefined.html"><span class="doc">Undefined</span></a><span> | </span><a class="sp-element reference internal" href="../../../dexpi-models/Builtin/String.html"><span class="doc">String</span></a></p>
+<p><strong>Multiplicity:</strong><span> </span><span>0..1</span></p>
+<p><strong>Ordered:</strong><span> </span><span>no</span></p>
+<p><strong>Unique:</strong><span> </span><span>no</span></p>
+<p><strong>RDL:</strong><span> </span><a class="reference external" href="http://data.posccaesar.org/rdl/RDS11856535">INSULATION MATERIAL ASSIGNMENT CLASS (http://data.posccaesar.org/rdl/RDS11856535)</a></p>
+</section>
+<section id="sp:discprofile.informationmodel.vesselextension.insulationthickness">
+<h2>InsulationThickness<a class="headerlink" href="#sp:discprofile.informationmodel.vesselextension.insulationthickness" title="Link to this heading">¶</a></h2>
+<p class="rubric">Data Property</p>
+<p>Insulation thickness.</p>
+<p><strong>Type:</strong><span> </span><a class="sp-element reference internal" href="../../../dexpi-models/Builtin/Undefined.html"><span class="doc">Undefined</span></a><span> | </span><span>&lt;</span><a class="sp-element reference internal" href="../../../dexpi-models/Core/PhysicalQuantities/PhysicalQuantity.html"><span class="doc">PhysicalQuantity</span></a><span> with </span><a class="sp-element reference internal" href="../../../dexpi-models/Core/PhysicalQuantities/PhysicalQuantity.html#sp:core.physicalquantities.physicalquantity.unittype"><span class="std std-ref">UnitType</span></a><span> → </span><a class="sp-element reference internal" href="../../../dexpi-models/Core/PhysicalQuantities/LengthUnit.html"><span class="doc">LengthUnit</span></a><span>&gt;</span></p>
+<p><strong>Multiplicity:</strong><span> </span><span>0..1</span></p>
+<p><strong>Ordered:</strong><span> </span><span>no</span></p>
+<p><strong>Unique:</strong><span> </span><span>no</span></p>
+<p><strong>RDL:</strong><span> </span><a class="reference external" href="http://data.posccaesar.org/rdl/RDS4238040">INSULATION THICKNESS (http://data.posccaesar.org/rdl/RDS4238040)</a></p>
+</section>
+<section id="sp:discprofile.informationmodel.vesselextension.insulationtype">
+<h2>InsulationType<a class="headerlink" href="#sp:discprofile.informationmodel.vesselextension.insulationtype" title="Link to this heading">¶</a></h2>
+<p class="rubric">Data Property</p>
+<p>The identification code for the insulation type.</p>
+<p><strong>Type:</strong><span> </span><a class="sp-element reference internal" href="../../../dexpi-models/Builtin/Undefined.html"><span class="doc">Undefined</span></a><span> | </span><a class="sp-element reference internal" href="../../../dexpi-models/Builtin/String.html"><span class="doc">String</span></a></p>
+<p><strong>Multiplicity:</strong><span> </span><span>0..1</span></p>
+<p><strong>Ordered:</strong><span> </span><span>no</span></p>
+<p><strong>Unique:</strong><span> </span><span>no</span></p>
+<p><strong>RDL:</strong><span> </span><a class="reference external" href="http://sandbox.dexpi.org/rdl/InsulationTypeAssignmentClass">INSULATION TYPE ASSIGNMENT CLASS (http://sandbox.dexpi.org/rdl/InsulationTypeAssignmentClass)</a></p>
 </section>
 <section id="sp:discprofile.informationmodel.vesselextension.processvesselcomponents">
 <h2>ProcessVesselComponents<a class="headerlink" href="#sp:discprofile.informationmodel.vesselextension.processvesselcomponents" title="Link to this heading">¶</a></h2>
@@ -178,6 +252,16 @@
 <p><strong>Type:</strong><span> </span><a class="sp-element reference internal" href="ProcessVesselComponent.html"><span class="doc">ProcessVesselComponent</span></a></p>
 <p><strong>Multiplicity:</strong><span> </span><span>*</span></p>
 <p><strong>Ordered:</strong><span> </span><span>no</span></p>
+</section>
+<section id="sp:discprofile.informationmodel.vesselextension.totalstoragecapacity">
+<h2>TotalStorageCapacity<a class="headerlink" href="#sp:discprofile.informationmodel.vesselextension.totalstoragecapacity" title="Link to this heading">¶</a></h2>
+<p class="rubric">Data Property</p>
+<p>Net storage capacity</p>
+<p><strong>Type:</strong><span> </span><a class="sp-element reference internal" href="../../../dexpi-models/Builtin/Undefined.html"><span class="doc">Undefined</span></a><span> | </span><span>&lt;</span><a class="sp-element reference internal" href="../../../dexpi-models/Core/PhysicalQuantities/PhysicalQuantity.html"><span class="doc">PhysicalQuantity</span></a><span> with </span><a class="sp-element reference internal" href="../../../dexpi-models/Core/PhysicalQuantities/PhysicalQuantity.html#sp:core.physicalquantities.physicalquantity.unittype"><span class="std std-ref">UnitType</span></a><span> → </span><a class="sp-element reference internal" href="../../../dexpi-models/Core/PhysicalQuantities/VolumeUnit.html"><span class="doc">VolumeUnit</span></a><span>&gt;</span></p>
+<p><strong>Multiplicity:</strong><span> </span><span>0..1</span></p>
+<p><strong>Ordered:</strong><span> </span><span>no</span></p>
+<p><strong>Unique:</strong><span> </span><span>no</span></p>
+<p><strong>RDL:</strong><span> </span><a class="reference external" href="http://data.posccaesar.org/rdl/RDS17034315">TOTAL STORAGE CAPACITY (http://data.posccaesar.org/rdl/RDS17034315)</a></p>
 </section>
 </section>
 
@@ -199,9 +283,14 @@
 <li><a class="reference internal" href="#Overview">Overview</a></li>
 <li><a class="reference internal" href="#Members">Members</a><ul>
 <li><a class="reference internal" href="#member-list-section-Composition Properties">Composition Properties</a></li>
+<li><a class="reference internal" href="#member-list-section-Data Properties">Data Properties</a></li>
 </ul>
 </li>
+<li><a class="reference internal" href="#sp:discprofile.informationmodel.vesselextension.insulationmaterial">InsulationMaterial</a></li>
+<li><a class="reference internal" href="#sp:discprofile.informationmodel.vesselextension.insulationthickness">InsulationThickness</a></li>
+<li><a class="reference internal" href="#sp:discprofile.informationmodel.vesselextension.insulationtype">InsulationType</a></li>
 <li><a class="reference internal" href="#sp:discprofile.informationmodel.vesselextension.processvesselcomponents">ProcessVesselComponents</a></li>
+<li><a class="reference internal" href="#sp:discprofile.informationmodel.vesselextension.totalstoragecapacity">TotalStorageCapacity</a></li>
 </ul>
 </li>
 </ul>

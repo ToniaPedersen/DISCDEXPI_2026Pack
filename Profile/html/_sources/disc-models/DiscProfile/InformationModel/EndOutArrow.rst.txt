@@ -1,0 +1,5 @@
+EndOutArrow
+===========
+
+.. sp:internal-autoelement::
+   :element: DiscProfile.InformationModel.EndOutArrow

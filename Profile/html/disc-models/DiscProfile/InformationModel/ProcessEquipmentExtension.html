@@ -5,11 +5,11 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>ProcessEquipmentExtension &#8212; DISC Profile 0.6.4</title>
+    <title>ProcessEquipmentExtension &#8212; DISC Profile 0.6.6</title>
     <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=b86133f3" />
     <link rel="stylesheet" type="text/css" href="../../../_static/basic_mod.css?v=9b2032db" />
     <link rel="stylesheet" type="text/css" href="../../../_static/sp.css" />
-    <script src="../../../_static/documentation_options.js?v=73d9a94e"></script>
+    <script src="../../../_static/documentation_options.js?v=e059a73d"></script>
     <script src="../../../_static/doctools.js?v=9bcbadda"></script>
     <script src="../../../_static/sphinx_highlight.js?v=dc90522c"></script>
     <script src="../../../_static/js/theme.js"></script>
@@ -31,7 +31,7 @@
         <p id="toggle_sidebar">
             <a href="#" title="Toggle sidebar">|||</a>
         </p>
-        <h1><a href="../../../index.html" title="Go to homepage">DISC Profile 0.6.4</a></h1>
+        <h1><a href="../../../index.html" title="Go to homepage">DISC Profile 0.6.6</a></h1>
 
         <a id="mode_toggle" href="#" @click.prevent="handleClick" :title="mode">
     <template v-if="mode == 'light'">
@@ -173,12 +173,26 @@
 <td><p>no</p></td>
 <td><p>Elevation information displayed in drawing</p></td>
 </tr>
-<tr class="row-odd"><td><p><a class="sp-element reference internal" href="#sp:discprofile.informationmodel.processequipmentextension.objectdisplayname"><span class="std std-ref">ObjectDisplayName</span></a></p></td>
+<tr class="row-odd"><td><p><a class="sp-element reference internal" href="#sp:discprofile.informationmodel.processequipmentextension.materialofconstructioncode"><span class="std std-ref">MaterialOfConstructionCode</span></a></p></td>
+<td><p>0..1</p></td>
+<td><p><a class="sp-element reference internal" href="../../../dexpi-models/Builtin/Undefined.html"><span class="doc">Undefined</span></a><span> | </span><a class="sp-element reference internal" href="../../../dexpi-models/Builtin/String.html"><span class="doc">String</span></a></p></td>
+<td><p>no</p></td>
+<td><p>no</p></td>
+<td><p>General Material of construction</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="sp-element reference internal" href="#sp:discprofile.informationmodel.processequipmentextension.objectdisplayname"><span class="std std-ref">ObjectDisplayName</span></a></p></td>
 <td><p>0..1</p></td>
 <td><p><a class="sp-element reference internal" href="../../../dexpi-models/Builtin/Undefined.html"><span class="doc">Undefined</span></a><span> | </span><a class="sp-element reference internal" href="../../../dexpi-models/Builtin/String.html"><span class="doc">String</span></a></p></td>
 <td><p>no</p></td>
 <td><p>no</p></td>
 <td><p>Label text as displayed on the P&amp;ID</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="sp-element reference internal" href="#sp:discprofile.informationmodel.processequipmentextension.purchaseorderidentificationcode"><span class="std std-ref">PurchaseOrderIdentificationCode</span></a></p></td>
+<td><p>0..1</p></td>
+<td><p><a class="sp-element reference internal" href="../../../dexpi-models/Builtin/Undefined.html"><span class="doc">Undefined</span></a><span> | </span><a class="sp-element reference internal" href="../../../dexpi-models/Builtin/String.html"><span class="doc">String</span></a></p></td>
+<td><p>no</p></td>
+<td><p>no</p></td>
+<td><p>Purchase Order code</p></td>
 </tr>
 <tr class="row-even"><td><p><a class="sp-element reference internal" href="#sp:discprofile.informationmodel.processequipmentextension.sequence"><span class="std std-ref">Sequence</span></a></p></td>
 <td><p>0..1</p></td>
@@ -201,6 +215,13 @@
 <td><p>no</p></td>
 <td><p>Letter code indicating the function of the item.</p></td>
 </tr>
+<tr class="row-odd"><td><p><a class="sp-element reference internal" href="#sp:discprofile.informationmodel.processequipmentextension.vendorcompanyname"><span class="std std-ref">VendorCompanyName</span></a></p></td>
+<td><p>0..1</p></td>
+<td><p><a class="sp-element reference internal" href="../../../dexpi-models/Builtin/Undefined.html"><span class="doc">Undefined</span></a><span> | </span><a class="sp-element reference internal" href="../../../dexpi-models/Builtin/String.html"><span class="doc">String</span></a></p></td>
+<td><p>no</p></td>
+<td><p>no</p></td>
+<td><p>Vendor name</p></td>
+</tr>
 </tbody>
 </table>
 </section>
@@ -214,6 +235,16 @@
 <p><strong>Unique:</strong><span> </span><span>no</span></p>
 <p><strong>RDL:</strong><span> </span><a class="reference external" href="http://noaka.org/rdl/ElevationAssignmentClass">ELEVATION ASSIGNMENT CLASS (http://noaka.org/rdl/ElevationAssignmentClass)</a></p>
 </section>
+<section id="sp:discprofile.informationmodel.processequipmentextension.materialofconstructioncode">
+<h2>MaterialOfConstructionCode<a class="headerlink" href="#sp:discprofile.informationmodel.processequipmentextension.materialofconstructioncode" title="Link to this heading">¶</a></h2>
+<p class="rubric">Data Property</p>
+<p>General Material of construction</p>
+<p><strong>Type:</strong><span> </span><a class="sp-element reference internal" href="../../../dexpi-models/Builtin/Undefined.html"><span class="doc">Undefined</span></a><span> | </span><a class="sp-element reference internal" href="../../../dexpi-models/Builtin/String.html"><span class="doc">String</span></a></p>
+<p><strong>Multiplicity:</strong><span> </span><span>0..1</span></p>
+<p><strong>Ordered:</strong><span> </span><span>no</span></p>
+<p><strong>Unique:</strong><span> </span><span>no</span></p>
+<p><strong>RDL:</strong><span> </span><a class="reference external" href="http://data.posccaesar.org/rdl/RDS1460719741">MATERIAL OF CONSTRUCTION CODE ASSIGNMENT CLASS (http://data.posccaesar.org/rdl/RDS1460719741)</a></p>
+</section>
 <section id="sp:discprofile.informationmodel.processequipmentextension.objectdisplayname">
 <h2>ObjectDisplayName<a class="headerlink" href="#sp:discprofile.informationmodel.processequipmentextension.objectdisplayname" title="Link to this heading">¶</a></h2>
 <p class="rubric">Data Property</p>
@@ -223,6 +254,16 @@
 <p><strong>Ordered:</strong><span> </span><span>no</span></p>
 <p><strong>Unique:</strong><span> </span><span>no</span></p>
 <p><strong>RDL:</strong><span> </span><a class="reference external" href="http://noaka.org/rdl/ObjectDisplayNameAssignmentClass">OBJECT DISPLAY NAME ASSIGNMENT CLASS (http://noaka.org/rdl/ObjectDisplayNameAssignmentClass)</a></p>
+</section>
+<section id="sp:discprofile.informationmodel.processequipmentextension.purchaseorderidentificationcode">
+<h2>PurchaseOrderIdentificationCode<a class="headerlink" href="#sp:discprofile.informationmodel.processequipmentextension.purchaseorderidentificationcode" title="Link to this heading">¶</a></h2>
+<p class="rubric">Data Property</p>
+<p>Purchase Order code</p>
+<p><strong>Type:</strong><span> </span><a class="sp-element reference internal" href="../../../dexpi-models/Builtin/Undefined.html"><span class="doc">Undefined</span></a><span> | </span><a class="sp-element reference internal" href="../../../dexpi-models/Builtin/String.html"><span class="doc">String</span></a></p>
+<p><strong>Multiplicity:</strong><span> </span><span>0..1</span></p>
+<p><strong>Ordered:</strong><span> </span><span>no</span></p>
+<p><strong>Unique:</strong><span> </span><span>no</span></p>
+<p><strong>RDL:</strong><span> </span><a class="reference external" href="http://data.posccaesar.org/rdl/RDS13599522">PURCHASE ORDER IDENTIFICATION CODE ASSIGNMENT CLASS (http://data.posccaesar.org/rdl/RDS13599522)</a></p>
 </section>
 <section id="sp:discprofile.informationmodel.processequipmentextension.sequence">
 <h2>Sequence<a class="headerlink" href="#sp:discprofile.informationmodel.processequipmentextension.sequence" title="Link to this heading">¶</a></h2>
@@ -254,6 +295,16 @@
 <p><strong>Unique:</strong><span> </span><span>no</span></p>
 <p><strong>RDL:</strong><span> </span><a class="reference external" href="http://noaka.org/rdl/TagTypeAssignmentClass">TAG TYPE ASSIGNMENT CLASS (http://noaka.org/rdl/TagTypeAssignmentClass)</a></p>
 </section>
+<section id="sp:discprofile.informationmodel.processequipmentextension.vendorcompanyname">
+<h2>VendorCompanyName<a class="headerlink" href="#sp:discprofile.informationmodel.processequipmentextension.vendorcompanyname" title="Link to this heading">¶</a></h2>
+<p class="rubric">Data Property</p>
+<p>Vendor name</p>
+<p><strong>Type:</strong><span> </span><a class="sp-element reference internal" href="../../../dexpi-models/Builtin/Undefined.html"><span class="doc">Undefined</span></a><span> | </span><a class="sp-element reference internal" href="../../../dexpi-models/Builtin/String.html"><span class="doc">String</span></a></p>
+<p><strong>Multiplicity:</strong><span> </span><span>0..1</span></p>
+<p><strong>Ordered:</strong><span> </span><span>no</span></p>
+<p><strong>Unique:</strong><span> </span><span>no</span></p>
+<p><strong>RDL:</strong><span> </span><a class="reference external" href="http://sandbox.dexpi.org/rdl/VendorCompanyNameAssignmentClass">VENDOR COMPANY NAME ASSIGNMENT CLASS (http://sandbox.dexpi.org/rdl/VendorCompanyNameAssignmentClass)</a></p>
+</section>
 </section>
 
 
@@ -277,10 +328,13 @@
 </ul>
 </li>
 <li><a class="reference internal" href="#sp:discprofile.informationmodel.processequipmentextension.elevation">Elevation</a></li>
+<li><a class="reference internal" href="#sp:discprofile.informationmodel.processequipmentextension.materialofconstructioncode">MaterialOfConstructionCode</a></li>
 <li><a class="reference internal" href="#sp:discprofile.informationmodel.processequipmentextension.objectdisplayname">ObjectDisplayName</a></li>
+<li><a class="reference internal" href="#sp:discprofile.informationmodel.processequipmentextension.purchaseorderidentificationcode">PurchaseOrderIdentificationCode</a></li>
 <li><a class="reference internal" href="#sp:discprofile.informationmodel.processequipmentextension.sequence">Sequence</a></li>
 <li><a class="reference internal" href="#sp:discprofile.informationmodel.processequipmentextension.specialitemnumber">SpecialItemNumber</a></li>
 <li><a class="reference internal" href="#sp:discprofile.informationmodel.processequipmentextension.tagtype">TagType</a></li>
+<li><a class="reference internal" href="#sp:discprofile.informationmodel.processequipmentextension.vendorcompanyname">VendorCompanyName</a></li>
 </ul>
 </li>
 </ul>

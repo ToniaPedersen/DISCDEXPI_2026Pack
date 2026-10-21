@@ -1,0 +1,5 @@
+PumpExtension
+=============
+
+.. sp:internal-autoelement::
+   :element: DiscProfile.InformationModel.PumpExtension
