@@ -1,0 +1,5 @@
+PipeFittingExtension
+====================
+
+.. sp:internal-autoelement::
+   :element: DiscProfile.InformationModel.PipeFittingExtension

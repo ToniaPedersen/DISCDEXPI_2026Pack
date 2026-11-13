@@ -5,11 +5,11 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>NozzleExtension &#8212; DISC Profile 0.6.6</title>
+    <title>NozzleExtension &#8212; DISC Profile 0.6.7</title>
     <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=b86133f3" />
     <link rel="stylesheet" type="text/css" href="../../../_static/basic_mod.css?v=9b2032db" />
     <link rel="stylesheet" type="text/css" href="../../../_static/sp.css" />
-    <script src="../../../_static/documentation_options.js?v=e059a73d"></script>
+    <script src="../../../_static/documentation_options.js?v=44212324"></script>
     <script src="../../../_static/doctools.js?v=9bcbadda"></script>
     <script src="../../../_static/sphinx_highlight.js?v=dc90522c"></script>
     <script src="../../../_static/js/theme.js"></script>
@@ -31,7 +31,7 @@
         <p id="toggle_sidebar">
             <a href="#" title="Toggle sidebar">|||</a>
         </p>
-        <h1><a href="../../../index.html" title="Go to homepage">DISC Profile 0.6.6</a></h1>
+        <h1><a href="../../../index.html" title="Go to homepage">DISC Profile 0.6.7</a></h1>
 
         <a id="mode_toggle" href="#" @click.prevent="handleClick" :title="mode">
     <template v-if="mode == 'light'">
@@ -189,40 +189,54 @@
 </tr>
 </thead>
 <tbody>
-<tr class="row-even"><td><p><a class="sp-element reference internal" href="#sp:discprofile.informationmodel.nozzleextension.heattracingtype"><span class="std std-ref">HeatTracingType</span></a></p></td>
+<tr class="row-even"><td><p><a class="sp-element reference internal" href="#sp:discprofile.informationmodel.nozzleextension.commissioningpackageidentifier"><span class="std std-ref">CommissioningPackageIdentifier</span></a></p></td>
+<td><p>0..1</p></td>
+<td><p><a class="sp-element reference internal" href="../../../dexpi-models/Builtin/Undefined.html"><span class="doc">Undefined</span></a><span> | </span><a class="sp-element reference internal" href="../../../dexpi-models/Builtin/String.html"><span class="doc">String</span></a></p></td>
+<td><p>no</p></td>
+<td><p>no</p></td>
+<td><p>Commissioning Package identifier</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="sp-element reference internal" href="#sp:discprofile.informationmodel.nozzleextension.heattracingtype"><span class="std std-ref">HeatTracingType</span></a></p></td>
 <td><p>0..1</p></td>
 <td><p><a class="sp-element reference internal" href="../../../dexpi-models/Plant/Enumerations/HeatTracingTypeClassification.html"><span class="doc">HeatTracingTypeClassification</span></a></p></td>
 <td><p>no</p></td>
 <td><p>no</p></td>
 <td><p>Indicates which type of heat tracing is used.</p></td>
 </tr>
-<tr class="row-odd"><td><p><a class="sp-element reference internal" href="#sp:discprofile.informationmodel.nozzleextension.heattracingtyperepresentation"><span class="std std-ref">HeatTracingTypeRepresentation</span></a></p></td>
+<tr class="row-even"><td><p><a class="sp-element reference internal" href="#sp:discprofile.informationmodel.nozzleextension.heattracingtyperepresentation"><span class="std std-ref">HeatTracingTypeRepresentation</span></a></p></td>
 <td><p>0..1</p></td>
 <td><p><a class="sp-element reference internal" href="../../../dexpi-models/Builtin/Undefined.html"><span class="doc">Undefined</span></a><span> | </span><a class="sp-element reference internal" href="../../../dexpi-models/Builtin/String.html"><span class="doc">String</span></a></p></td>
 <td><p>no</p></td>
 <td><p>no</p></td>
 <td><p>The heat tracing type represented as a string.</p></td>
 </tr>
-<tr class="row-even"><td><p><a class="sp-element reference internal" href="#sp:discprofile.informationmodel.nozzleextension.isheattracingsafetycritical"><span class="std std-ref">IsHeatTracingSafetyCritical</span></a></p></td>
+<tr class="row-odd"><td><p><a class="sp-element reference internal" href="#sp:discprofile.informationmodel.nozzleextension.isheattracingsafetycritical"><span class="std std-ref">IsHeatTracingSafetyCritical</span></a></p></td>
 <td><p>0..1</p></td>
 <td><p><a class="sp-element reference internal" href="../../../dexpi-models/Builtin/Undefined.html"><span class="doc">Undefined</span></a><span> | </span><a class="sp-element reference internal" href="../../../dexpi-models/Builtin/Boolean.html"><span class="doc">Boolean</span></a></p></td>
 <td><p>no</p></td>
 <td><p>no</p></td>
 <td><p>Set to ‘true’ if heat tracing is safety critical.</p></td>
 </tr>
-<tr class="row-odd"><td><p><a class="sp-element reference internal" href="#sp:discprofile.informationmodel.nozzleextension.isvirtualmount"><span class="std std-ref">IsVirtualMount</span></a></p></td>
+<tr class="row-even"><td><p><a class="sp-element reference internal" href="#sp:discprofile.informationmodel.nozzleextension.isvirtualmount"><span class="std std-ref">IsVirtualMount</span></a></p></td>
 <td><p>0..1</p></td>
 <td><p><a class="sp-element reference internal" href="../../../dexpi-models/Builtin/Undefined.html"><span class="doc">Undefined</span></a><span> | </span><a class="sp-element reference internal" href="../../../dexpi-models/Builtin/Boolean.html"><span class="doc">Boolean</span></a></p></td>
 <td><p>no</p></td>
 <td><p>no</p></td>
 <td><p>Set to ‘true’ if the Nozzle is included in the DEXPI modelling and is in reality a mounting.</p></td>
 </tr>
-<tr class="row-even"><td><p><a class="sp-element reference internal" href="#sp:discprofile.informationmodel.nozzleextension.itemtag"><span class="std std-ref">ItemTag</span></a></p></td>
+<tr class="row-odd"><td><p><a class="sp-element reference internal" href="#sp:discprofile.informationmodel.nozzleextension.itemtag"><span class="std std-ref">ItemTag</span></a></p></td>
 <td><p>0..1</p></td>
 <td><p><a class="sp-element reference internal" href="../../../dexpi-models/Builtin/Undefined.html"><span class="doc">Undefined</span></a><span> | </span><a class="sp-element reference internal" href="../../../dexpi-models/Builtin/String.html"><span class="doc">String</span></a></p></td>
 <td><p>no</p></td>
 <td><p>no</p></td>
 <td><p>Tag name as stored in the tag register</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="sp-element reference internal" href="#sp:discprofile.informationmodel.nozzleextension.nominaldiameterrepresentation"><span class="std std-ref">NominalDiameterRepresentation</span></a></p></td>
+<td><p>0..1</p></td>
+<td><p><a class="sp-element reference internal" href="../../../dexpi-models/Builtin/Undefined.html"><span class="doc">Undefined</span></a><span> | </span><a class="sp-element reference internal" href="../../../dexpi-models/Builtin/String.html"><span class="doc">String</span></a></p></td>
+<td><p>no</p></td>
+<td><p>no</p></td>
+<td><p>Nominal diameter for the nozzle</p></td>
 </tr>
 <tr class="row-odd"><td><p><a class="sp-element reference internal" href="#sp:discprofile.informationmodel.nozzleextension.objectdisplayname"><span class="std std-ref">ObjectDisplayName</span></a></p></td>
 <td><p>0..1</p></td>
@@ -245,8 +259,25 @@
 <td><p>no</p></td>
 <td><p>Letter code indicating the type of the item.</p></td>
 </tr>
+<tr class="row-even"><td><p><a class="sp-element reference internal" href="#sp:discprofile.informationmodel.nozzleextension.tieinpointidentifier"><span class="std std-ref">TieInPointIdentifier</span></a></p></td>
+<td><p>0..1</p></td>
+<td><p><a class="sp-element reference internal" href="../../../dexpi-models/Builtin/Undefined.html"><span class="doc">Undefined</span></a><span> | </span><a class="sp-element reference internal" href="../../../dexpi-models/Builtin/String.html"><span class="doc">String</span></a></p></td>
+<td><p>no</p></td>
+<td><p>no</p></td>
+<td><p>Tie In Point identifier</p></td>
+</tr>
 </tbody>
 </table>
+</section>
+<section id="sp:discprofile.informationmodel.nozzleextension.commissioningpackageidentifier">
+<h2>CommissioningPackageIdentifier<a class="headerlink" href="#sp:discprofile.informationmodel.nozzleextension.commissioningpackageidentifier" title="Link to this heading">¶</a></h2>
+<p class="rubric">Data Property</p>
+<p>Commissioning Package identifier</p>
+<p><strong>Type:</strong><span> </span><a class="sp-element reference internal" href="../../../dexpi-models/Builtin/Undefined.html"><span class="doc">Undefined</span></a><span> | </span><a class="sp-element reference internal" href="../../../dexpi-models/Builtin/String.html"><span class="doc">String</span></a></p>
+<p><strong>Multiplicity:</strong><span> </span><span>0..1</span></p>
+<p><strong>Ordered:</strong><span> </span><span>no</span></p>
+<p><strong>Unique:</strong><span> </span><span>no</span></p>
+<p><strong>RDL:</strong><span> </span><a class="reference external" href="http://noaka.org/rdl/CommissioningPackageIdentifierAssignmentClass">COMMISSIONING PACKAGE IDENTIFIER ASSIGNMENT CLASS (http://noaka.org/rdl/CommissioningPackageIdentifierAssignmentClass)</a></p>
 </section>
 <section id="sp:discprofile.informationmodel.nozzleextension.heattracingtype">
 <h2>HeatTracingType<a class="headerlink" href="#sp:discprofile.informationmodel.nozzleextension.heattracingtype" title="Link to this heading">¶</a></h2>
@@ -298,6 +329,16 @@
 <p><strong>Unique:</strong><span> </span><span>no</span></p>
 <p><strong>RDL:</strong><span> </span><a class="reference external" href="http://noaka.org/rdl/ItemTagAssignmentClass">ITEM TAG ASSIGNMENT CLASS (http://noaka.org/rdl/ItemTagAssignmentClass)</a></p>
 </section>
+<section id="sp:discprofile.informationmodel.nozzleextension.nominaldiameterrepresentation">
+<h2>NominalDiameterRepresentation<a class="headerlink" href="#sp:discprofile.informationmodel.nozzleextension.nominaldiameterrepresentation" title="Link to this heading">¶</a></h2>
+<p class="rubric">Data Property</p>
+<p>Nominal diameter for the nozzle</p>
+<p><strong>Type:</strong><span> </span><a class="sp-element reference internal" href="../../../dexpi-models/Builtin/Undefined.html"><span class="doc">Undefined</span></a><span> | </span><a class="sp-element reference internal" href="../../../dexpi-models/Builtin/String.html"><span class="doc">String</span></a></p>
+<p><strong>Multiplicity:</strong><span> </span><span>0..1</span></p>
+<p><strong>Ordered:</strong><span> </span><span>no</span></p>
+<p><strong>Unique:</strong><span> </span><span>no</span></p>
+<p><strong>RDL:</strong><span> </span><a class="reference external" href="http://sandbox.dexpi.org/rdl/NominalDiameterRepresentationAssignmentClass">NOMINAL DIAMETER REPRESENTATION ASSIGNMENT CLASS (http://sandbox.dexpi.org/rdl/NominalDiameterRepresentationAssignmentClass)</a></p>
+</section>
 <section id="sp:discprofile.informationmodel.nozzleextension.objectdisplayname">
 <h2>ObjectDisplayName<a class="headerlink" href="#sp:discprofile.informationmodel.nozzleextension.objectdisplayname" title="Link to this heading">¶</a></h2>
 <p class="rubric">Data Property</p>
@@ -337,6 +378,16 @@
 <p><strong>Unique:</strong><span> </span><span>no</span></p>
 <p><strong>RDL:</strong><span> </span><a class="reference external" href="http://noaka.org/rdl/TagTypeAssignmentClass">TAG TYPE ASSIGNMENT CLASS (http://noaka.org/rdl/TagTypeAssignmentClass)</a></p>
 </section>
+<section id="sp:discprofile.informationmodel.nozzleextension.tieinpointidentifier">
+<h2>TieInPointIdentifier<a class="headerlink" href="#sp:discprofile.informationmodel.nozzleextension.tieinpointidentifier" title="Link to this heading">¶</a></h2>
+<p class="rubric">Data Property</p>
+<p>Tie In Point identifier</p>
+<p><strong>Type:</strong><span> </span><a class="sp-element reference internal" href="../../../dexpi-models/Builtin/Undefined.html"><span class="doc">Undefined</span></a><span> | </span><a class="sp-element reference internal" href="../../../dexpi-models/Builtin/String.html"><span class="doc">String</span></a></p>
+<p><strong>Multiplicity:</strong><span> </span><span>0..1</span></p>
+<p><strong>Ordered:</strong><span> </span><span>no</span></p>
+<p><strong>Unique:</strong><span> </span><span>no</span></p>
+<p><strong>RDL:</strong><span> </span><a class="reference external" href="http://noaka.org/rdl/TieInPointIdentifierAssignmentClass">TIE IN POINT IDENTIFIER ASSIGNMENT CLASS (http://noaka.org/rdl/TieInPointIdentifierAssignmentClass)</a></p>
+</section>
 </section>
 
 
@@ -360,15 +411,18 @@
 <li><a class="reference internal" href="#member-list-section-Data Properties">Data Properties</a></li>
 </ul>
 </li>
+<li><a class="reference internal" href="#sp:discprofile.informationmodel.nozzleextension.commissioningpackageidentifier">CommissioningPackageIdentifier</a></li>
 <li><a class="reference internal" href="#sp:discprofile.informationmodel.nozzleextension.heattracingtype">HeatTracingType</a></li>
 <li><a class="reference internal" href="#sp:discprofile.informationmodel.nozzleextension.heattracingtyperepresentation">HeatTracingTypeRepresentation</a></li>
 <li><a class="reference internal" href="#sp:discprofile.informationmodel.nozzleextension.isheattracingsafetycritical">IsHeatTracingSafetyCritical</a></li>
 <li><a class="reference internal" href="#sp:discprofile.informationmodel.nozzleextension.isvirtualmount">IsVirtualMount</a></li>
 <li><a class="reference internal" href="#sp:discprofile.informationmodel.nozzleextension.itemtag">ItemTag</a></li>
+<li><a class="reference internal" href="#sp:discprofile.informationmodel.nozzleextension.nominaldiameterrepresentation">NominalDiameterRepresentation</a></li>
 <li><a class="reference internal" href="#sp:discprofile.informationmodel.nozzleextension.objectdisplayname">ObjectDisplayName</a></li>
 <li><a class="reference internal" href="#sp:discprofile.informationmodel.nozzleextension.processvesselcomponent">ProcessVesselComponent</a></li>
 <li><a class="reference internal" href="#sp:discprofile.informationmodel.nozzleextension.sequence">Sequence</a></li>
 <li><a class="reference internal" href="#sp:discprofile.informationmodel.nozzleextension.tagtype">TagType</a></li>
+<li><a class="reference internal" href="#sp:discprofile.informationmodel.nozzleextension.tieinpointidentifier">TieInPointIdentifier</a></li>
 </ul>
 </li>
 </ul>
